@@ -35,9 +35,22 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+Two Linux commands that I found most valuable are ls and cd.
+
+The ls command shows the files and folders in the current directory. It helps engineers quickly see the project structure and manage files easily.
+
+The cd command is used to change directories. It is essential for new engineers because it allows them to navigate between folders and work efficiently in the system.
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+ได้เลย 👍 นี่เวอร์ชันที่ **ง่ายกว่า ใช้คำศัพท์พื้นฐาน แต่เกิน 50 คำแน่นอน**
+
+---
+
+**Answer:**
+
+After one and a half years in the ISNE program, I would advise new students to study regularly and not wait until the last minute. Some subjects can be difficult, especially programming, so practice is very important. Try to understand the lessons step by step. Do not be shy to ask teachers or friends for help. It is also important to manage your time well and balance study and rest. If you stay focused and keep trying, you will improve every semester.
+
+
+
